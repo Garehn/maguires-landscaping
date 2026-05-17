@@ -1,0 +1,9 @@
+*.log
+.DS_Store
+.claude/
+.env
+.env.local
+.next
+.vercel
+node_modules
+out
