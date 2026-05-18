@@ -19,15 +19,15 @@ const fraunces = Fraunces({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Maguires Landscaping — Garden design & build, Newcastle & Lake Macquarie',
+    default: 'Maguires Landscaping — Garden design, build & construction, Charlestown',
     template: '%s · Maguires Landscaping',
   },
   description:
-    'A Charlestown-based landscape design and build studio working across Newcastle, Lake Macquarie and the Hunter coast.',
+    'A Charlestown-based landscape design, build and construction studio working across Newcastle and Lake Macquarie — retaining, structural decks, paved courtyards, pool surrounds and planting.',
   openGraph: {
     title: 'Maguires Landscaping',
     description:
-      'A Charlestown-based landscape design and build studio working across Newcastle, Lake Macquarie and the Hunter coast.',
+      'A Charlestown-based landscape design, build and construction studio working across Newcastle and Lake Macquarie — retaining, structural decks, paved courtyards, pool surrounds and planting.',
     type: 'website',
   },
 };

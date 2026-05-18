@@ -15,10 +15,10 @@ export default function ServicesPage() {
         <FadeIn>
           <div className="eyebrow mb-6">Services</div>
           <h1 className="display max-w-5xl text-balance">
-            Design, build, plant, <span className="display-italic">tend.</span>
+            Design, build, construct, plant, <span className="display-italic">tend.</span>
           </h1>
           <p className="mt-10 body-lg max-w-2xl text-pretty">
-            One studio. Four parts of the same job. We can take a project from a first conversation through to its third spring, or step in at any point in between.
+            One Charlestown studio. The same crew from first sketch to the structural work to the third spring of pruning — so the retaining wall, the deck and the planting are all built by people who know the rest of the garden.
           </p>
         </FadeIn>
       </section>

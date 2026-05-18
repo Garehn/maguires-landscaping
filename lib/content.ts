@@ -18,19 +18,19 @@ export const nav = [
 
 export const home = {
   hero: {
-    eyebrow: 'Landscape design & build · Newcastle & Lake Macquarie',
+    eyebrow: 'Landscape design, build & construction · Charlestown, Newcastle',
     title: 'Gardens that hold time.',
-    sub: 'A Charlestown studio building considered outdoor spaces along the Hunter coast — from lake-edge gardens to coastal terraces.',
+    sub: 'A Charlestown studio designing and building considered outdoor spaces across Newcastle and Lake Macquarie — retaining walls and structural decks, paved courtyards, pool surrounds, and the planting that ties them together.',
   },
   intro:
-    'We design and build gardens that settle into a place — quiet compositions of stone, timber, water and planting tuned to the Hunter. The work is slow on purpose. We take on a small number of projects each year, and we stay with them until the planting has rooted.',
+    'We design and build gardens that settle into a place — and on Newcastle blocks that usually means a fair amount of construction first. Retaining walls, footings, structural timber, drainage. Quiet compositions of stone, timber, water and planting on top. The work is slow on purpose. We take on a small number of projects each year out of the Charlestown studio, and we stay with them until the planting has rooted.',
   pullQuote:
     'A good garden is the one you forget you have. It is simply there, becoming itself.',
   testimonial: {
     quote:
-      'They listened first, drew second, dug third. Two years on the garden is still the best thing we did to the house.',
+      'They listened first, drew second, dug third. The retaining alone took six weeks — and two years on, the garden is still the best thing we did to the house.',
     author: 'Eleanor M.',
-    project: 'Merewether — courtyard and rear garden',
+    project: 'Merewether — retained rear garden and courtyard',
   },
 };
 
@@ -44,8 +44,8 @@ export const coreServices = [
   },
   {
     id: 'hardscape',
-    title: 'Hardscape Construction',
-    body: 'Paving, retaining walls, timber decks, pergolas and outdoor structures.',
+    title: 'Hardscape & Construction',
+    body: 'Engineered retaining walls, footings, paving, structural timber decks, pergolas, pool surrounds and outdoor rooms — the build work most Newcastle blocks need before any planting goes in.',
     icon: 'hardscape' as const,
   },
   {
@@ -85,8 +85,8 @@ export const services = [
   },
   {
     id: 'build',
-    title: 'Landscape Build',
-    body: 'Stonework, carpentry, drainage, irrigation, lighting. Our crews are small and they stay on a site until it is done. We use materials that age well in coastal air — bluestone, hardwood, marine-grade steel, lime mortar.',
+    title: 'Landscape Build & Construction',
+    body: 'Retaining walls, footings, structural decks, stonework, carpentry, drainage, irrigation, lighting. Our crews handle the construction side — engineered retaining, pool surrounds and outdoor rooms — that Charlestown and Lake Macquarie blocks tend to need. Materials chosen for Hunter coastal air: bluestone, hardwood, marine-grade steel, lime mortar.',
     image: 'service_build' as const,
   },
   {
@@ -118,8 +118,8 @@ export const process = [
   },
   {
     n: '03',
-    title: 'Build',
-    body: 'Programmed across stone, structure, soil and planting. One project lead on site every day. Weekly client updates with photographs. We finish what we start.',
+    title: 'Build & construction',
+    body: 'Programmed across structure, stone, soil and planting — retaining and footings first, then the decks and paving, then the garden on top. One project lead on site every day. Weekly client updates with photographs. We finish what we start.',
     image: 'process_build' as const,
   },
   {
@@ -133,28 +133,28 @@ export const process = [
 export const portfolio = [
   {
     id: 'merewether-courtyard',
-    title: 'Courtyard & rear garden',
+    title: 'Retained rear garden & courtyard',
     location: 'Merewether, NSW',
     year: '2024',
     image: 'portfolio_1' as const,
   },
   {
     id: 'warners-bay-lakeside',
-    title: 'Lakeside garden',
+    title: 'Lakeside deck & garden build',
     location: 'Warners Bay, NSW',
     year: '2023',
     image: 'portfolio_2' as const,
   },
   {
     id: 'cooks-hill-terrace',
-    title: 'Terrace garden',
+    title: 'Terraced courtyard & pergola',
     location: 'Cooks Hill, NSW',
     year: '2023',
     image: 'portfolio_3' as const,
   },
   {
     id: 'eleebana-grounds',
-    title: 'Grounds & meadow',
+    title: 'Pool surround & grounds',
     location: 'Eleebana, NSW',
     year: '2022',
     image: 'portfolio_4' as const,
@@ -162,14 +162,14 @@ export const portfolio = [
 ];
 
 export const recentJobs = [
-  { image: 'slider_1' as const, caption: 'Merewether — courtyard at dusk' },
-  { image: 'slider_2' as const, caption: 'Bar Beach — coastal native poolside' },
+  { image: 'slider_1' as const, caption: 'Merewether — retained courtyard at dusk' },
+  { image: 'slider_2' as const, caption: 'Bar Beach — coastal pool surround' },
   { image: 'slider_3' as const, caption: 'New Lambton — parterre & olive' },
-  { image: 'slider_4' as const, caption: 'Cooks Hill — kitchen garden' },
-  { image: 'slider_5' as const, caption: 'Warners Bay — lakeside deck' },
+  { image: 'slider_4' as const, caption: 'Cooks Hill — kitchen garden & pergola' },
+  { image: 'slider_5' as const, caption: 'Warners Bay — structural lakeside deck' },
   { image: 'slider_6' as const, caption: 'Adamstown Heights — jacaranda vista' },
-  { image: 'portfolio_1' as const, caption: 'Merewether — front courtyard' },
-  { image: 'portfolio_3' as const, caption: 'Cooks Hill — terrace' },
+  { image: 'portfolio_1' as const, caption: 'Merewether — front courtyard & retaining' },
+  { image: 'portfolio_3' as const, caption: 'Cooks Hill — terrace build' },
 ];
 
 export const beforeAfters = [
@@ -195,17 +195,21 @@ export const beforeAfters = [
 
 export const about = {
   lead:
-    'Maguires is a landscape design and build studio based in Charlestown. We take on a small number of projects a year across Newcastle and Lake Macquarie, and we look after them long after the planting is in.',
+    'Maguires is a landscape design, build and construction studio based in Charlestown. We take on a small number of projects a year across Newcastle and Lake Macquarie — most of them involve a serious amount of structural work before the planting goes in — and we look after them long after.',
   body: [
-    'The studio was founded on a simple idea: that a garden is a piece of architecture, and a piece of agriculture, and a piece of someone\'s home — and it deserves to be handled with all three in mind.',
-    'We draw in measured plans. We build with crews we have worked with for years. We plant from a nursery we run ourselves, so the trees that go in are not the ones that fit in a ute — they are the ones the garden needed.',
+    'The studio was founded on a simple idea: that a garden is a piece of architecture, a piece of construction, a piece of agriculture, and a piece of someone\'s home — and it deserves to be handled with all four in mind.',
+    'We draw in measured plans. We build with crews we have worked with for years, including our own structural crew — so the retaining walls, footings and decks are not subcontracted at the last hour. We plant from a nursery we run ourselves, so the trees that go in are not the ones that fit in a ute — they are the ones the garden needed.',
   ],
   pullQuote:
     'We are not the cheapest. We are not the fastest. We are the ones still on the phone in year three.',
   values: [
     {
+      title: 'Built to last',
+      body: 'Engineered retaining, real footings, proper drainage. The construction work is the half you do not see — and the half that decides whether the garden lasts.',
+    },
+    {
       title: 'Materials that age',
-      body: 'Bluestone, hardwood, marine-grade steel, lime mortar. Nothing the salt air will chew through in five years.',
+      body: 'Bluestone, hardwood, marine-grade steel, lime mortar. Nothing the salt off the Hunter coast will chew through in five years.',
     },
     {
       title: 'Soil first',
@@ -213,7 +217,7 @@ export const about = {
     },
     {
       title: 'Slow on purpose',
-      body: 'We take six to eight projects a year. Yours is one of them or it is not — we will not stretch.',
+      body: 'We take six to eight projects a year out of the Charlestown studio. Yours is one of them or it is not — we will not stretch.',
     },
   ],
 };
